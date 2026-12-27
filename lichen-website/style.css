@@ -134,6 +134,9 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
 .system li::marker { color: var(--teal-2); }
 .system p { margin-top: 0.6rem; }
 .live-view { max-width: 50rem; }
+.kit { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.5rem 3.5rem; align-items: center; margin: 2rem 0 3rem; }
+.kit img { width: 100%; height: auto; border-radius: 6px; }
+.kit p { margin-top: 0.6rem; }
 .live-view p { margin: 0.6rem 0 1.5rem; }
 .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 1.25rem; font-weight: 600; }
 .top .jump { grid-column: 1 / -1; margin-top: 0.5rem; font-size: 1rem; }
@@ -177,7 +180,7 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
 @media (max-width: 900px) {
   .section { padding: 3.75rem 0; }
   .top { padding: 2.5rem 0 2.25rem; }
-  .top .wrap, .two, .system, .step-pair { grid-template-columns: minmax(0, 1fr); }
+  .top .wrap, .two, .system, .step-pair, .kit { grid-template-columns: minmax(0, 1fr); }
   .step-pair { gap: 0; }
   .system:nth-of-type(even) > img { order: 0; }
   .system { padding: 2.5rem 0; }
