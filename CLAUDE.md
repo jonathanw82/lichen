@@ -10,16 +10,22 @@ The product itself (Django/React/daemon) lives in `~/Aura`.
 
 ## Structure (easy to get wrong)
 - **Pages live at the repo root**: `index.html`, `solutions.html`. Nav links are root-relative (`/solutions.html`, `/#contact`).
-- `lichen-website/` holds **shared assets only**: `style.css`, `particles.js`, `assets/images/`, `emailjs-template.html`.
+- `lichen-website/` holds **shared assets only**: `style.css`, `site.js` (the phone menu and screenshot viewer), `particles.js` (unused), `assets/images/`, `emailjs-template.html`.
   Reference them with absolute paths (`/lichen-website/style.css`). Never put copies of the HTML pages in it.
 
 ## Positioning & style
 - The audience is **commercial glasshouse and polytunnel growers**. Don't write home or hobby-grower copy. Cover both glasshouses and polytunnels.
-- The layout is modelled on ostara.io: problem → how it works → benefits → solution tabs → FAQ.
+- **It must look natural, not AI-made** (owner, 27-12-2026): real photos only (no AI-made or AI-upscaled ones), plain growers' words, no long dashes,
+  no capital-letter labels above headings, no icon tiles, no one-phrase-in-orange headings.
+- Vertical farming gets a light mention only (one line on the home page, one question on Solutions).
 - Palette: deep teal `#0b3d3f` / `#135c5e` with a warm amber `#f2994a` accent. Use the existing CSS variables in `style.css`.
+- Nothing from another company's server may hold a page up: fonts load without blocking, EmailJS only when someone starts on the form,
+  and the video is `preload="none"`. Choosing a menu link must close the phone menu.
+- When `style.css` or `site.js` changes, raise the `?v=` number in both pages.
 - No horizontal scroll on mobile. The nav must fit at 360px.
 
 ## Images
 - Process supplied photos with PIL: `.convert('RGB')`, `.thumbnail((1600,1600))`, then save as JPEG at quality 82–85 into
-  `lichen-website/assets/images/`. Keep files small, because the site has no build pipeline to optimise them.
+  `lichen-website/assets/images/`. The front page photo is wider
+  (`glasshouse-2400.jpg`), because it fills the screen. Never enlarge a small photo. Keep files small, because the site has no build pipeline to optimise them.
 - App screenshots should be real Lichen UI captures, not mockups.
