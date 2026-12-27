@@ -27,7 +27,7 @@ The product itself (Django/React/daemon) lives in `~/Aura`.
 
 ## Claims
 - Only say what the app does (check `~/Aura`). Staff rights are a fixed list, not something a customer ticks.
-- Plug-ins are staff messaging (ready), advanced lighting and vertical farms (both "Coming next"; don't say they are finished or in use on farms until they are). Staff logins are part of Lichen itself.
+- Plug-ins are staff messaging (ready), advanced lighting and vertical farms (no status label on any of them, owner 27-12-2026; both say "talk to us". Don't say they are finished or in use on farms until they are). Staff logins are part of Lichen itself.
 
 ## Images
 - Process supplied photos with PIL: `.convert('RGB')`, `.thumbnail((1600,1600))`, then save as JPEG at quality 82–85 into
