@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://www.lichengrow.com/lichen-website/assets/images/share.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/lichen-website/assets/favicon.ico?v=2" type="image/x-icon" />
-  <link rel="stylesheet" href="/lichen-website/style.css?v=11" />
+  <link rel="stylesheet" href="/lichen-website/style.css?v=12" />
   <!-- Loaded without holding the page up: until the fonts arrive it shows in the computer's own -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" media="print" onload="this.media='all'" />
@@ -26,9 +26,10 @@
     <div class="wrap">
       <a class="nav-brand" href="/"><img src="/lichen-website/assets/logo.png?v=2" width="207" height="256" alt="" />Lichen</a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="/solutions.html">What it does</a></li>
+        <li><a href="#looks-after">What it looks after</a></li>
         <li><a href="#how-it-works">How it works</a></li>
         <li><a href="#who-its-for">Who it’s for</a></li>
+        <li><a href="/solutions.html">In detail</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#faq">Questions</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -69,60 +70,22 @@
           <li>Hours spent walking round to read gauges</li>
         </ul>
       </div>
+      <p class="next">Lichen is made to help with all of these. Here it is in just over a minute.</p>
     </div>
   </section>
 
-  <section class="section section--tint" id="how-it-works">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <p class="intro">These are pictures of Lichen itself, showing an example farm. Select any of them to see it larger.</p>
-
-      <div class="step">
-        <div class="step-text">
-          <h3>See the whole site at once</h3>
-          <p>Temperature, humidity, CO₂, soil moisture, EC, pH, water level and light, for every growing area, as it is now.</p>
-        </div>
-        <button class="shot-open" type="button" title="See it larger"><picture><source media="(max-width: 640px)" srcset="/lichen-website/assets/images/app-overview-small.png" width="1570" height="1433" /><img src="/lichen-website/assets/images/app-overview.png" width="2368" height="1433" loading="lazy" alt="Lichen showing two growing areas, with temperature, humidity, soil, light and vent readings for Polytunnel 2" /></picture></button>
-      </div>
-
-      <div class="step-pair">
-        <div class="step">
-          <div class="step-text">
-            <h3>Change things from your phone</h3>
-            <p>Open a vent, start the watering or switch the lights, on site or at home. Hand it back to automatic when you’re done.</p>
-          </div>
-          <button class="shot-open phone" type="button" title="See it larger"><picture><img src="/lichen-website/assets/images/app-phone.png" width="780" height="1440" loading="lazy" alt="The vent control on a phone, set to automatic and 60 percent open" /></picture></button>
-        </div>
-        <div class="step">
-          <div class="step-text">
-            <h3>Let it run on your targets</h3>
-            <p>Decide when vents open, how dry the soil can get and when the lights come on. Lichen works to those limits at two in the morning as well as at midday.</p>
-          </div>
-          <button class="shot-open" type="button" title="See it larger"><picture><img src="/lichen-website/assets/images/app-vents.png" width="1640" height="1015" loading="lazy" alt="Vent settings: the temperatures at which vents close, open and fully open" /></picture></button>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-text">
-          <h3>Look back at what happened</h3>
-          <p>Go back up to 30 days in any area. When a crop does well, or doesn’t, you can see the conditions it had.</p>
-        </div>
-        <button class="shot-open" type="button" title="See it larger"><picture><source media="(max-width: 640px)" srcset="/lichen-website/assets/images/app-graphs-small.png" width="1153" height="854" /><img src="/lichen-website/assets/images/app-graphs.png" width="2000" height="1534" loading="lazy" alt="Temperature and humidity graphs for the last 24 hours" /></picture></button>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="promo-video">
+  <section class="section section--tint" id="promo-video">
     <div class="wrap video">
       <h2>A quick look at Lichen</h2>
       <!-- preload="none": the video is 31 MB, and fetching any of it on opening kept the browser's loading sign going -->
       <video controls preload="none" playsinline poster="/lichen-website/assets/video/lichen-poster-2.jpg" width="1920" height="1080">
         <source src="https://pub-cf98da827f52460a8bcfcd24c58b3c5c.r2.dev/lichen-promo-new-27-12-2026-clouds.mp4" type="video/mp4" />
       </video>
+      <p class="next">That’s the quick version. Here’s each part in turn.</p>
     </div>
   </section>
 
-  <section class="section section--tint">
+  <section class="section" id="looks-after">
     <div class="wrap">
       <h2>What it looks after</h2>
       <div class="photos">
@@ -147,21 +110,45 @@
           <p>Lights, water and feed for stacked beds, as a plug-in.</p>
         </a>
       </div>
+      <p class="next">You work all of these from the same few screens.</p>
     </div>
   </section>
 
-  <section class="section section--teal" id="who-its-for">
+  <section class="section section--tint" id="how-it-works">
     <div class="wrap">
-      <h2>For people who grow for a living</h2>
-      <p class="intro">Lichen is made for commercial glasshouses and polytunnels, whether that’s one structure or several sites.</p>
-      <dl class="facts">
-        <div><dt>It tells you when something’s wrong</dt><dd>You get an alert when a reading goes outside the limits you’ve set.</dd></div>
-        <div><dt>It runs on your site</dt><dd>Lichen runs on its own small computer at your place, so vents and watering carry on if the internet goes down.</dd></div>
-        <div><dt>It works with what you have</dt><dd>It’s designed to run the vents, irrigation and lighting already fitted. What can stay depends on your equipment, and we’ll tell you first.</dd></div>
-        <div><dt>It grows with you</dt><dd>Add sensors, growing areas and sites as you need them, all under one login.</dd></div>
-        <div><dt>You stay in charge</dt><dd>Take over any vent, pump or light by hand at any time.</dd></div>
-        <div><dt>Your records stay yours</dt><dd>Your readings are kept on your own equipment.</dd></div>
-      </dl>
+      <h2>How it works</h2>
+      <p class="intro">These are pictures of Lichen itself, showing an example farm. Select any of them to see it larger.</p>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>1. See the whole site at once</h3>
+            <p>Temperature, humidity, CO₂, soil moisture, EC, pH, water level and light, for every growing area, as it is now.</p>
+          </div>
+          <button class="shot-open" type="button" title="See it larger"><picture><source media="(max-width: 640px)" srcset="/lichen-website/assets/images/app-overview-small.png" width="1570" height="1433" /><img src="/lichen-website/assets/images/app-overview.png" width="2368" height="1433" loading="lazy" alt="Lichen showing two growing areas, with temperature, humidity, soil, light and vent readings for Polytunnel 2" /></picture></button>
+        </li>
+        <li>
+          <div>
+            <h3>2. Let it run on your targets</h3>
+            <p>Decide when vents open, how dry the soil can get and when the lights come on. Lichen works to those limits at two in the morning as well as at midday.</p>
+          </div>
+          <button class="shot-open" type="button" title="See it larger"><picture><img src="/lichen-website/assets/images/app-vents.png" width="1640" height="1015" loading="lazy" alt="Vent settings: the temperatures at which vents close, open and fully open" /></picture></button>
+        </li>
+        <li>
+          <div>
+            <h3>3. Change things from your phone</h3>
+            <p>Open a vent, start the watering or switch the lights, on site or at home. Hand it back to automatic when you’re done.</p>
+          </div>
+          <button class="shot-open phone" type="button" title="See it larger"><picture><img src="/lichen-website/assets/images/app-phone.png" width="780" height="1440" loading="lazy" alt="The vent control on a phone, set to automatic and 60 percent open" /></picture></button>
+        </li>
+        <li>
+          <div>
+            <h3>4. Look back at what happened</h3>
+            <p>Go back up to 30 days in any area. When a crop does well, or doesn’t, you can see the conditions it had.</p>
+          </div>
+          <button class="shot-open" type="button" title="See it larger"><picture><source media="(max-width: 640px)" srcset="/lichen-website/assets/images/app-graphs-small.png" width="1153" height="854" /><img src="/lichen-website/assets/images/app-graphs.png" width="2000" height="1534" loading="lazy" alt="Temperature and humidity graphs for the last 24 hours" /></picture></button>
+        </li>
+      </ol>
+      <p class="next">You don’t have to do it all yourself, either.</p>
     </div>
   </section>
 
@@ -183,11 +170,27 @@
           <p>They see only the farms they work on. They can run the vents, fans, watering, lights and crops, but not change the set-up.</p>
         </li>
       </ol>
-      <button class="shot-open people-shot" type="button" title="See it larger"><img src="/lichen-website/assets/images/app-people.png" width="1740" height="716" loading="lazy" alt="The staff and admins page in Lichen, listing a main admin, an admin and two staff, with the farms each one works on" /></button>
+      <p class="next"><a href="/solutions.html#team">See the page where you manage your team</a></p>
     </div>
   </section>
 
-  <section class="section section--tint" id="plug-ins">
+  <section class="section section--teal" id="who-its-for">
+    <div class="wrap">
+      <h2>For people who grow for a living</h2>
+      <p class="intro">Lichen is made for commercial glasshouses and polytunnels, whether that’s one structure or several sites.</p>
+      <dl class="facts">
+        <div><dt>It tells you when something’s wrong</dt><dd>You get an alert when a reading goes outside the limits you’ve set.</dd></div>
+        <div><dt>It runs on your site</dt><dd>Lichen runs on its own small computer at your place, so vents and watering carry on if the internet goes down.</dd></div>
+        <div><dt>It works with what you have</dt><dd>It’s designed to run the vents, irrigation and lighting already fitted. What can stay depends on your equipment, and we’ll tell you first.</dd></div>
+        <div><dt>It grows with you</dt><dd>Add sensors, growing areas and sites as you need them, all under one login.</dd></div>
+        <div><dt>You stay in charge</dt><dd>Take over any vent, pump or light by hand at any time.</dd></div>
+        <div><dt>Your records stay yours</dt><dd>Your readings are kept on your own equipment.</dd></div>
+      </dl>
+      <p class="next">That covers most sites. If yours needs more, you can add to it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="plug-ins">
     <div class="wrap two">
       <div>
         <h2>Add to it with plug-ins</h2>
@@ -199,10 +202,11 @@
         <li><a href="/solutions.html#advanced-lighting">Advanced lighting</a><br />For lights that can dim or change spectrum.</li>
         <li><a href="/solutions.html#vertical">Vertical farms</a><br />Stacked beds and grow rooms.</li>
       </ul>
+      <p class="next">What you pay depends on what you need.</p>
     </div>
   </section>
 
-  <section class="section" id="pricing">
+  <section class="section section--tint" id="pricing">
     <div class="wrap two">
       <h2>Pricing</h2>
       <div>
@@ -213,7 +217,7 @@
     </div>
   </section>
 
-  <section class="section section--tint" id="faq">
+  <section class="section" id="faq">
     <div class="wrap">
       <h2>Questions growers ask</h2>
       <div class="faq">
@@ -242,10 +246,11 @@
           <p>Always. Any vent, pump or light can be switched by hand in Lichen, then handed back to automatic.</p>
         </details>
       </div>
+      <p class="next">Can’t see your question? Ask us below.</p>
     </div>
   </section>
 
-  <section class="section" id="contact">
+  <section class="section section--tint" id="contact">
     <div class="wrap two">
       <div>
         <h2>Tell us about your site</h2>
@@ -280,7 +285,7 @@
     <div class="wrap">
       <p>&copy; 2026 Lichen. Glasshouse and polytunnel control.<br />Photos designed by <a href="https://www.magnific.com" rel="noopener">Magnific</a> (formerly Freepik) and from Pixabay.</p>
       <nav aria-label="Footer">
-        <a href="/solutions.html">What it does</a>
+        <a href="/solutions.html">In detail</a>
         <a href="/#pricing">Pricing</a>
         <a href="/#contact">Contact</a>
         <a href="mailto:lichengrow@gmail.com">lichengrow@gmail.com</a>

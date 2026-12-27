@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://www.lichengrow.com/lichen-website/assets/images/share.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/lichen-website/assets/favicon.ico?v=2" type="image/x-icon" />
-  <link rel="stylesheet" href="/lichen-website/style.css?v=11" />
+  <link rel="stylesheet" href="/lichen-website/style.css?v=12" />
   <!-- Loaded without holding the page up: until the fonts arrive it shows in the computer's own -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700&display=swap" media="print" onload="this.media='all'" />
@@ -26,11 +26,12 @@
     <div class="wrap">
       <a class="nav-brand" href="/"><img src="/lichen-website/assets/logo.png?v=2" width="207" height="256" alt="" />Lichen</a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="/solutions.html" aria-current="page">What it does</a></li>
+        <li><a href="/#looks-after">What it looks after</a></li>
         <li><a href="/#how-it-works">How it works</a></li>
         <li><a href="/#who-its-for">Who it’s for</a></li>
+        <li><a href="/solutions.html" aria-current="page">In detail</a></li>
         <li><a href="/#pricing">Pricing</a></li>
-        <li><a href="#faq">Questions</a></li>
+        <li><a href="/#faq">Questions</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
       <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
@@ -44,7 +45,7 @@
       <div>
         <p>Vents, watering and lights all change how a crop grows, so it helps to see them together. Lichen runs all three in each growing area, and you can check or change them from your phone or tablet.</p>
       </div>
-      <p class="jump"><a href="#environment">Climate</a><a href="#irrigation">Watering</a><a href="#lighting">Lighting</a><a href="#team">Your team</a><a href="#features">All features</a><a href="#plug-ins">Plug-ins</a></p>
+      <p class="jump"><a href="#environment">Climate</a><a href="#irrigation">Watering</a><a href="#lighting">Lighting</a><a href="#fitting">Fitting it</a><a href="#team">Your team</a><a href="#features">All features</a><a href="#plug-ins">Plug-ins</a><a href="#faq">Questions</a></p>
     </div>
   </header>
 
@@ -92,11 +93,24 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section--teal" id="fitting">
     <div class="wrap">
-      <h2>On the screen</h2>
-      <p class="intro">Every growing area is on one page. This is an example farm.</p>
-      <div class="step" style="margin-top:2rem"><button class="shot-open" type="button" title="See it larger"><picture><source media="(max-width: 640px)" srcset="/lichen-website/assets/images/app-overview-small.png" width="1570" height="1433" /><img src="/lichen-website/assets/images/app-overview.png" width="2368" height="1433" loading="lazy" alt="Lichen showing two growing areas, with temperature, humidity, soil, light and vent readings for Polytunnel 2" /></picture></button></div>
+      <h2>The practical side</h2>
+      <div class="kit">
+        <img src="/lichen-website/assets/images/panel.jpg" width="1127" height="608" loading="lazy" alt="Inside a control panel: a power supply, a safety relay and two motor drives, all wired up" />
+        <div>
+          <h3>Fitting it to your equipment</h3>
+          <p>Vents, fans, pumps and lights are usually switched from a control panel like this one. We look at what you have first, then tell you what can stay and what needs adding.</p>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Adding sensors</dt><dd>Connect a new sensor and it shows up in Lichen, ready to be given a name and a place.</dd></div>
+        <div><dt>No internet needed to run</dt><dd>Lichen makes its decisions on your site, so it carries on if the connection drops.</dd></div>
+        <div><dt>On your phone</dt><dd>Put Lichen on your home screen and open it like any other app.</dd></div>
+        <div><dt>Spotting faults</dt><dd>If a sensor stops reporting, you can see it straight away, along with how reliable it has been.</dd></div>
+        <div><dt>Security</dt><dd>Each device has its own login, which can be cancelled without touching the others.</dd></div>
+        <div><dt>Backup</dt><dd>Save your whole farm’s setup and put it back if you ever need to.</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -123,28 +137,7 @@
     </div>
   </section>
 
-  <section class="section section--teal">
-    <div class="wrap">
-      <h2>The practical side</h2>
-      <div class="kit">
-        <img src="/lichen-website/assets/images/panel.jpg" width="1127" height="608" loading="lazy" alt="Inside a control panel: a power supply, a safety relay and two motor drives, all wired up" />
-        <div>
-          <h3>Fitting it to your equipment</h3>
-          <p>Vents, fans, pumps and lights are usually switched from a control panel like this one. We look at what you have first, then tell you what can stay and what needs adding.</p>
-        </div>
-      </div>
-      <dl class="facts">
-        <div><dt>Adding sensors</dt><dd>Connect a new sensor and it shows up in Lichen, ready to be given a name and a place.</dd></div>
-        <div><dt>No internet needed to run</dt><dd>Lichen makes its decisions on your site, so it carries on if the connection drops.</dd></div>
-        <div><dt>On your phone</dt><dd>Put Lichen on your home screen and open it like any other app.</dd></div>
-        <div><dt>Spotting faults</dt><dd>If a sensor stops reporting, you can see it straight away, along with how reliable it has been.</dd></div>
-        <div><dt>Security</dt><dd>Each device has its own login, which can be cancelled without touching the others.</dd></div>
-        <div><dt>Backup</dt><dd>Save your whole farm’s setup and put it back if you ever need to.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section" id="features">
+  <section class="section section--tint" id="features">
     <div class="wrap">
       <h2>Everything that comes with Lichen</h2>
       <p class="intro">All of this is included. What you can use depends on the sensors and equipment you have.</p>
@@ -218,7 +211,7 @@
     </div>
   </section>
 
-  <section class="section section--tint" id="plug-ins">
+  <section class="section" id="plug-ins">
     <div class="wrap">
       <h2>Plug-ins: add what you need</h2>
       <p class="intro">A plug-in is an extra part of Lichen that can be switched on for your site. It appears in the same app, with the same logins. If you don’t need it, you never see it. Plug-ins cost extra, on top of your Lichen subscription.</p>
@@ -266,7 +259,7 @@
     </div>
   </section>
 
-  <section class="section" id="faq">
+  <section class="section section--tint" id="faq">
     <div class="wrap">
       <h2>Questions</h2>
       <div class="faq">
@@ -308,7 +301,7 @@
     <div class="wrap">
       <p>&copy; 2026 Lichen. Glasshouse and polytunnel control.<br />Photos designed by <a href="https://www.magnific.com" rel="noopener">Magnific</a> (formerly Freepik) and from Pixabay.</p>
       <nav aria-label="Footer">
-        <a href="/solutions.html">What it does</a>
+        <a href="/solutions.html">In detail</a>
         <a href="/#pricing">Pricing</a>
         <a href="/#contact">Contact</a>
         <a href="mailto:lichengrow@gmail.com">lichengrow@gmail.com</a>
