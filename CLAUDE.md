@@ -17,7 +17,8 @@ The product itself (Django/React/daemon) lives in `~/Aura`.
 - The audience is **commercial glasshouse and polytunnel growers**. Don't write home or hobby-grower copy. Cover both glasshouses and polytunnels.
 - **It must look natural, not AI-made** (owner, 27-12-2026): real photos only (no AI-made or AI-upscaled ones), plain growers' words, no long dashes,
   no capital-letter labels above headings, no icon tiles, no one-phrase-in-orange headings.
-- Vertical farming gets a light mention only (one line on the home page, one question on Solutions).
+- Vertical farming gets a light mention only (a fourth picture on the home page, a short section and one question on Solutions), saying it is still being
+  built until it has run on real equipment.
 - Palette: deep teal `#0b3d3f` / `#135c5e` with a warm amber `#f2994a` accent. Use the existing CSS variables in `style.css`.
 - Nothing from another company's server may hold a page up: fonts load without blocking, EmailJS only when someone starts on the form,
   and the video is `preload="none"`. Choosing a menu link must close the phone menu.

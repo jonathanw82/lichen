@@ -94,12 +94,11 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
 .video video { width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 2rem; border-radius: 8px; background: var(--teal); }
 
 /* ── What it controls ── */
-.photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-top: 2.5rem; }
+.photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; margin-top: 2.5rem; }
 .photos a { color: inherit; text-decoration: none; }
 .photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
 .photos h3 { margin: 1.1rem 0 0.35rem; }
 .photos a:hover h3 { text-decoration: underline; }
-.aside { max-width: 68ch; margin-top: 2.75rem; }
 
 /* ── Facts in two columns ── */
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4.5rem; margin-top: 2.25rem; }
@@ -163,7 +162,7 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
   .step-pair { gap: 0; }
   .system:nth-of-type(even) > img { order: 0; }
   .system { padding: 2.5rem 0; }
-  .photos { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts { grid-template-columns: minmax(0, 1fr); }
 
   .nav-toggle { display: inline-flex; }
@@ -178,6 +177,7 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
   .wrap { padding: 0 1.25rem; }
   .top p, .intro { font-size: 1.06rem; }
   .top-photo img { height: 340px; }
+  .photos { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
   .faq p { padding-right: 0; }
   /* Room to push the picture around, since fitted to a phone it's no bigger than on the page */
   .img-modal { align-items: flex-start; justify-content: flex-start; overflow: auto; padding: 4.5rem 1rem 1rem; }
