@@ -136,6 +136,7 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
 .live-view { max-width: 50rem; }
 .live-view p { margin: 0.6rem 0 1.5rem; }
 .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 1.25rem; font-weight: 600; }
+.top .jump { grid-column: 1 / -1; margin-top: 0.5rem; font-size: 1rem; }
 
 /* ── Questions ── */
 .faq { max-width: 820px; margin-top: 2rem; border-bottom: 1px solid var(--line); }
