@@ -108,6 +108,22 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
 .section--teal .facts > div { border-color: rgba(255, 255, 255, 0.22); }
 .section--teal .facts dt { color: #fff; }
 
+/* ── Who can do what ── */
+.roles { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; margin-top: 2.25rem; }
+.roles li { border-top: 3px solid var(--teal); padding-top: 1.1rem; }
+.roles p { margin-top: 0.4rem; }
+.after { margin-top: 2rem; }
+
+/* ── The full list, and plug-ins ── */
+.feature-groups { columns: 3; column-gap: 3rem; margin-top: 2.25rem; }
+.feature-groups > div { break-inside: avoid; padding-bottom: 2.25rem; }
+.feature-groups ul, .plugs ul { margin: 0.6rem 0 0 1.15rem; }
+.feature-groups li, .plugs li { margin-top: 0.4rem; }
+.feature-groups li::marker, .plugs li::marker { color: var(--teal-2); }
+.plugs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4.5rem; margin: 2.5rem 0 1.5rem; }
+.state { font-size: 0.95rem; font-weight: 600; color: var(--teal-2); }
+.plugs .state, .system .state { margin: 0.15rem 0 0.6rem; }
+
 /* ── Solutions page: one block per system ── */
 .system { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 4.5rem; align-items: center; padding: 3.25rem 0; }
 .system + .system { border-top: 1px solid var(--line); }
@@ -163,7 +179,9 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
   .system:nth-of-type(even) > img { order: 0; }
   .system { padding: 2.5rem 0; }
   .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .facts { grid-template-columns: minmax(0, 1fr); }
+  .facts, .roles, .plugs { grid-template-columns: minmax(0, 1fr); }
+  .roles, .plugs { gap: 2rem; }
+  .feature-groups { columns: 2; }
 
   .nav-toggle { display: inline-flex; }
   .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #fff; border-bottom: 1px solid var(--line); padding: 0 1.25rem 0.75rem; }
@@ -177,6 +195,7 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
   .wrap { padding: 0 1.25rem; }
   .top p, .intro { font-size: 1.06rem; }
   .top-photo img { height: 340px; }
+  .feature-groups { columns: 1; }
   .photos { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
   .faq p { padding-right: 0; }
   /* Room to push the picture around, since fitted to a phone it's no bigger than on the page */

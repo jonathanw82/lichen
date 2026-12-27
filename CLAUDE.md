@@ -25,6 +25,10 @@ The product itself (Django/React/daemon) lives in `~/Aura`.
 - When `style.css` or `site.js` changes, raise the `?v=` number in both pages.
 - No horizontal scroll on mobile. The nav must fit at 360px.
 
+## Claims
+- Only say what the app does (check `~/Aura`). Staff rights are a fixed list, not something a customer ticks.
+- Plug-ins are staff messaging (ready), advanced lighting and vertical farms (both "Being built now"). Staff logins are part of Lichen itself.
+
 ## Images
 - Process supplied photos with PIL: `.convert('RGB')`, `.thumbnail((1600,1600))`, then save as JPEG at quality 82–85 into
   `lichen-website/assets/images/`. The front page photo is wider
