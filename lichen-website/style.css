@@ -133,6 +133,8 @@ h3 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
 .system li { margin-top: 0.55rem; }
 .system li::marker { color: var(--teal-2); }
 .system p { margin-top: 0.6rem; }
+.live-view { max-width: 50rem; }
+.live-view p { margin: 0.6rem 0 1.5rem; }
 .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 1.25rem; font-weight: 600; }
 
 /* ── Questions ── */
