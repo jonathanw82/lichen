@@ -16,6 +16,14 @@
   // Coming back with the browser's Back button restores the page as it was left
   window.addEventListener('pageshow', function () { setMenu(false); });
 
+  // The moving water picture plays only while it's on the screen, and never for people who've asked for less movement
+  let loop = document.querySelector('video.loop');
+  if (loop && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    new IntersectionObserver(function (seen) {
+      if (seen[0].isIntersecting) loop.play().catch(function () {}); else loop.pause();
+    }, { threshold: 0.4 }).observe(loop);
+  }
+
   let modal = document.getElementById('img-modal');
   let modalImg = document.getElementById('img-modal-img');
   let closeBtn = document.getElementById('img-modal-close');
